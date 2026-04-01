@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.film-card {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.film-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 25px 25px 40px -15px rgb(249 168 212);
+}
+
+.card-header {
+    background: linear-gradient(180deg, #fce7f3 0%, transparent 100%);
+}
